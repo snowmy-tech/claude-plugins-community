@@ -660,7 +660,7 @@
         "url": "https://github.com/scala-digest/agent4s.git",
         "path": "plugins/agent4s",
         "ref": "main",
-        "sha": "f1cfbc864692783694aa4a81784733864591a540"
+        "sha": "6f5c706e0598e430775a6e6f954c2e9fb4ebb59a"
       },
       "homepage": "https://github.com/scala-digest/agent4s/blob/main/README.md"
     },
