@@ -755,7 +755,7 @@
         "url": "https://github.com/rustamfi/agentic-teams.git",
         "path": "plugins/dev-team",
         "ref": "main",
-        "sha": "756319d0185c05108c51ee4d83e07ffe93da5004"
+        "sha": "98960ebbca0353833fbf88e08266817ec21c644e"
       },
       "homepage": "https://github.com/rustamfi/agentic-teams"
     },
