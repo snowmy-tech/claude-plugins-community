@@ -311,7 +311,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/adaptlypost/claude-plugin.git",
-        "sha": "d2ea0e76d31508e45ae4a9b5b7f088999c67b027"
+        "sha": "ff727fe40eb1478bd586f64cdcc1a92084430e45"
       },
       "homepage": "https://adaptlypost.com/features/agents"
     },
