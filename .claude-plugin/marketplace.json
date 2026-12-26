@@ -321,7 +321,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/adcontextprotocol/adcp-client.git",
-        "sha": "d7242bbf6c1e8ec6bbde33e87a65fbb2cbfbddf9"
+        "sha": "8296108fe3fe061e2034700b7332b45865aa48d9"
       },
       "homepage": "https://github.com/adcontextprotocol/adcp-client"
     },
