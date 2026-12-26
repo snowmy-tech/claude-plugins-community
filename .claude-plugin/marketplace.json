@@ -386,7 +386,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/Ad-Up-VC/adup-claude-plugin.git",
-        "sha": "5ac4e325f14cb2446328ab89cba890411cfae3e0"
+        "sha": "b326850a6ddfc86ac437214b14870adcf518de71"
       },
       "homepage": "https://www.adup.io"
     },
