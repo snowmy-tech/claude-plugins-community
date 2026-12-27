@@ -1283,7 +1283,7 @@
         "url": "https://github.com/awslabs/agent-plugins.git",
         "path": "plugins/amazon-location-service",
         "ref": "main",
-        "sha": "7a17df718d26f07414b876e77a7480fa25089b08"
+        "sha": "166915af63c9d3eb7e966c810845cb14e599eb3b"
       },
       "homepage": "https://github.com/awslabs/agent-plugins"
     },
