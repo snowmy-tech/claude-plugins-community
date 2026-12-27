@@ -1833,7 +1833,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/asodevapp/skills.git",
-        "sha": "2ba6f60f7c9f04e0565ddabb2910086f42095e9e"
+        "sha": "31a3ab0798f8fea6eb0490dc322066a9702521ae"
       },
       "homepage": "https://aso.dev/tools/ai-skills/"
     },
