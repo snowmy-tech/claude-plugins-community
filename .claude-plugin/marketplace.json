@@ -1723,7 +1723,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/armosec/armoctl.git",
-        "sha": "a87feb0babec89c5265fb765a3a611865668714b"
+        "sha": "a1fc754833c38f485a6856456d8912d195851092"
       },
       "homepage": "https://hub.armosec.io/docs/claude-code"
     },
