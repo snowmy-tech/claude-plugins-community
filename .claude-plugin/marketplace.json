@@ -1733,7 +1733,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/armoriq/armorClaude.git",
-        "sha": "d4cd8fd9cc5148064cf778937ba130df2532589e"
+        "sha": "a205d820030681e004c30e2b2c89618bb1b70566"
       },
       "homepage": "https://armorclaude-docs.armoriq.ai"
     },
