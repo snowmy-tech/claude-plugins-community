@@ -1315,7 +1315,7 @@
         "url": "https://github.com/amplitude/mcp-marketplace.git",
         "path": "plugins/amplitude",
         "ref": "main",
-        "sha": "90c0a8e658db547ab63a2210e84be07c23ce4cd0"
+        "sha": "9d1ff43595c485c5c8f06a64fcdb540d2749a96d"
       },
       "homepage": "https://github.com/amplitude/mcp-marketplace/"
     },
