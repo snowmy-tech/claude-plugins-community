@@ -1545,7 +1545,7 @@
         "url": "MSApps-Mobile/claude-plugins",
         "path": "plugins/apify-scraper",
         "ref": "main",
-        "sha": "578bd7dc2a26cbb5e0852f0b386a455b16372c7b"
+        "sha": "39fcd334bd8518c3907ff122b33f133f6fd87b4a"
       },
       "homepage": "https://github.com/MSApps-Mobile/claude-plugins/tree/main/plugins/apify-scraper"
     },
