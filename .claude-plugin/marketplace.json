@@ -1639,7 +1639,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/appwrite/claude-plugin.git",
-        "sha": "a42b16918159183a0d556e305fea4d240a9e3823"
+        "sha": "9922a0811171205baa5fdc2907d810ac892eb7f1"
       },
       "homepage": "https://appwrite.io"
     },
