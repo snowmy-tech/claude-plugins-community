@@ -1260,7 +1260,7 @@
         "source": "url",
         "url": "https://github.com/haandol/alps-writer-mcp.git",
         "path": "plugins/alps-writer",
-        "sha": "b147816dd5e257d4a7d6d87428487d211286ddc7"
+        "sha": "bb8cce2128cf5a4aa8fda0846ff4cb9c159fdcbf"
       },
       "homepage": "https://github.com/haandol/alps-writer-mcp"
     },
