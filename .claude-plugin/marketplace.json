@@ -2751,7 +2751,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/browser-use/browser-harness.git",
-        "sha": "f5eaf904b221dde0118eba1496961c3dc20fda88"
+        "sha": "d0c571855661620fbe0645aa82e3242dd39eb40f"
       },
       "homepage": "https://browser-use.com"
     },
