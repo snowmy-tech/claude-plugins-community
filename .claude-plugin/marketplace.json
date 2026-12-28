@@ -2181,7 +2181,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/mohitkale/azure-devkit.git",
-        "sha": "08e5969ceff9c90389900c4b39e446b8317b9f25"
+        "sha": "a784bb6612baec4fff72d0dfb2565da36b96a65c"
       },
       "homepage": "https://github.com/mohitkale/azure-devkit"
     },
