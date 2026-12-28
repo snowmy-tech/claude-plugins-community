@@ -2161,7 +2161,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/microsoft/azure-skills.git",
-        "sha": "66cd9273ed146a311699898596bc916711494481"
+        "sha": "0d4ddd407ee765b60b432b58b725ee0a7094e19e"
       },
       "homepage": "https://github.com/microsoft/azure-skills"
     },
