@@ -2401,7 +2401,7 @@
         "url": "https://github.com/Bigdata-com/bigdata-plugins-marketplace.git",
         "path": "plugins/bigdata-com",
         "ref": "main",
-        "sha": "74ec89c998c78c04c3f4c2a3d1396c5e5935847a"
+        "sha": "45c8ea760e058e618869307a3393e6a5740d72ed"
       },
       "homepage": "https://docs.bigdata.com/mcp-reference/plugins/bigdata-com"
     },
