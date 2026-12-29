@@ -3486,7 +3486,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/fseitun/claude-account-guard.git",
-        "sha": "583a828d10a36f155b986285b30795256aa46f15"
+        "sha": "7b862df815d0ca301ccd60777aa6ee64e6750fa6"
       },
       "homepage": "https://github.com/fseitun/claude-account-guard"
     },
