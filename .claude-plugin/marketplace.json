@@ -3394,7 +3394,7 @@
         "url": "https://github.com/chucks-ai/claude.git",
         "path": "plugins/chucks",
         "ref": "main",
-        "sha": "bbb019bd12577fab518283105c2bcda5ba55605b"
+        "sha": "60dea2b99a665ad60bd503c6988da876be855a48"
       },
       "homepage": "https://www.chucks.ai/"
     },
