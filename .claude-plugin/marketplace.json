@@ -3250,7 +3250,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/CellCog/cellcog-plugin.git",
-        "sha": "18a7aa5795d032396e9b9a1978162216648c49e8"
+        "sha": "22a20a172ff6662b9e78afa87717c1e11061d2a8"
       },
       "homepage": "https://cellcog.ai"
     },
