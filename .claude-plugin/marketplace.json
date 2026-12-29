@@ -3994,7 +3994,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/liatrio-labs/claude-deep-review.git",
-        "sha": "7c130b85c0b30c1ea13245807f5c2eb0323aed17"
+        "sha": "9a88993b79bdb18c393e50a787ec59eef2113267"
       },
       "homepage": "https://github.com/liatrio-labs/claude-deep-review"
     },
