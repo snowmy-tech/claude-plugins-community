@@ -2908,7 +2908,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/cadbuildr/cadbuildr-ai-plugin.git",
-        "sha": "c4390aafe48e1554c0d0eaf8f77aee7c4ae00889"
+        "sha": "51ab569726abef5a5f682ed33e4885473c79166f"
       },
       "homepage": "https://github.com/cadbuildr/cadbuildr-ai-plugin"
     },
