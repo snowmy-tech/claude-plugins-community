@@ -2825,7 +2825,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/buildkite/skills.git",
-        "sha": "5bbd53d496b9dd5cd7b3e0a2d8345daa333c3f4e"
+        "sha": "5fce5a4ed0c84566d4aff4e5efa340834b768a32"
       },
       "homepage": "https://buildkite.com/docs"
     },
