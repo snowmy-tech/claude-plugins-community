@@ -4014,7 +4014,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/QuantumInkDev/claude-discord-status.git",
-        "sha": "2d8fb41a34c2379a9f49025fdb29f0729e454c5d"
+        "sha": "1cf6acc6267ad563b4d0273e870127f02af6e5e1"
       },
       "homepage": "https://github.com/QuantumInkDev/claude-discord-status#readme"
     },
