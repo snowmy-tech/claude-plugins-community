@@ -5044,7 +5044,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ClickHouse/clickhouse-claude-code-plugin.git",
-        "sha": "988a7a39834af9c9e14ec3650365243e2cfc6882"
+        "sha": "5c32382e1450551cfeb21b1220bd3104e75c6384"
       },
       "homepage": "https://github.com/ClickHouse/clickhouse-claude-code-plugin"
     },
