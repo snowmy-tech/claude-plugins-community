@@ -5562,7 +5562,7 @@
         "url": "https://github.com/coinpaprika/claude-marketplace.git",
         "path": "plugins/dexpaprika-claude-plugin",
         "ref": "main",
-        "sha": "02c59f13b2eebea867f1f656726173e93dc432d8"
+        "sha": "61a2fb8cb09e4ffe285008a466353dd5e353d4d7"
       },
       "homepage": "https://coinpaprika.com"
     },
