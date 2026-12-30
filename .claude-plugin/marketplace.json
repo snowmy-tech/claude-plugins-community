@@ -5414,7 +5414,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/mlgraham/coderocket-plugin.git",
-        "sha": "e9c93e8ec37fc77bd948c16fd47b8aaed10203a0"
+        "sha": "100db71277393855ae92e259432b4363f76e31c5"
       },
       "homepage": "https://deploy.coderocket.com"
     },
