@@ -4776,7 +4776,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/AxGord/claude-workflow.git",
-        "sha": "ea7a7e60f4452a9c8e1f1689b67a6d0d00fb2a27"
+        "sha": "79316d0d22e4d95196d4d89cc839829317959da1"
       },
       "homepage": "https://github.com/AxGord/claude-workflow"
     },
