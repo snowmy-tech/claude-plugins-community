@@ -5146,7 +5146,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/cloudflare/skills.git",
-        "sha": "f96bff754e428838818017f75817f0f9428acd48"
+        "sha": "632f781b4a1f889050af7dbf70e83375135ba1ad"
       },
       "homepage": "https://github.com/cloudflare/skills"
     },
