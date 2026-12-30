@@ -4396,7 +4396,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/pmprompt/claude-plugin-product-management.git",
-        "sha": "3114dbe33fa2c38f781414c0b835023508db445f"
+        "sha": "ee55c0d4f35e31d29227d61f817580f5d684517b"
       },
       "homepage": "https://github.com/pmprompt/claude-plugin-product-management"
     },
