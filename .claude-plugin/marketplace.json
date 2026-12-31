@@ -5740,7 +5740,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/conductor-oss/conductor-skills.git",
-        "sha": "0edfd5e00e7458ca0954e556027323c8e63b625a"
+        "sha": "62c96e8b6ed0dd55df6d2c8f8e99a66367504442"
       },
       "homepage": "https://docs.conductor-oss.org/devguide/how-tos/conductor-skills.html"
     },
