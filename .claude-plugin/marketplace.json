@@ -5942,7 +5942,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/conversiontools/agent-skills.git",
-        "sha": "b46fedcb80175b98753b8b4adbd2cbbcc3ca077e"
+        "sha": "e326cf006b12ecc277ebfe846e236864b1b9da1d"
       },
       "homepage": "https://conversiontools.io/docs/claude-plugin"
     },
