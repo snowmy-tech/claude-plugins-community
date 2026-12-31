@@ -6560,7 +6560,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/astronomer/agents.git",
-        "sha": "dbd9bb79c4f7b7ac9c1cdd2b4b75213c81f423e5"
+        "sha": "30333d303393aa08f6b251c71998374ad5c61576"
       },
       "homepage": "https://github.com/astronomer/agents"
     },
