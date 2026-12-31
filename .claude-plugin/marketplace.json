@@ -6127,7 +6127,7 @@
         "url": "MSApps-Mobile/claude-plugins",
         "path": "plugins/cowork-session-fixer",
         "ref": "main",
-        "sha": "578bd7dc2a26cbb5e0852f0b386a455b16372c7b"
+        "sha": "1b161d28bfaeb78abec954d5cd581ae68442b602"
       },
       "homepage": "https://github.com/MSApps-Mobile/claude-plugins/tree/main/plugins/cowork-session-fixer"
     },
