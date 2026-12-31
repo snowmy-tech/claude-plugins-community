@@ -5832,7 +5832,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/netlify/context-and-tools.git",
-        "sha": "132eadc5655f2043620ca2b8c294aa23e9d375b0"
+        "sha": "ad0f24fd0e373f67a7db9d28b9dea81c6ca67aa6"
       },
       "homepage": "https://github.com/netlify/context-and-tools"
     },
