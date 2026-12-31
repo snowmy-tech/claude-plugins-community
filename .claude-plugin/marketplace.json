@@ -6447,7 +6447,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/Eventual-Inc/Daft.git",
-        "sha": "eb10366e0761eeb5f11c916a2eafb24c0e282db9"
+        "sha": "865feff8cc479360afa5deed1645cd1338c07e29"
       },
       "homepage": "https://daft.ai"
     },
