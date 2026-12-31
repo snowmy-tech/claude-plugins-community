@@ -6668,7 +6668,7 @@
         "url": "https://github.com/microsoft/Dataverse-skills.git",
         "path": ".github/plugins/dataverse",
         "ref": "main",
-        "sha": "e61db16db018b10807e6e270a34bd9a5275f5285"
+        "sha": "d4c596ab8607fe4d2093365ff5e260562fa70a62"
       },
       "homepage": "https://github.com/microsoft/Dataverse-skills"
     },
