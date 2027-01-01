@@ -7481,7 +7481,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/dominodatalab/domino-claude-plugin.git",
-        "sha": "d86698d74d56d3934c8f8ddccb4f6aa55eb2bba7"
+        "sha": "6e5879f8fe31f42dc5dedd58a44e8636c0750643"
       },
       "homepage": "https://github.com/dominodatalab/domino-claude-plugin"
     },
