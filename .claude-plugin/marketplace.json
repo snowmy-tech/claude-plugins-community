@@ -7351,7 +7351,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/mohitkale/docker-kubernetes.git",
-        "sha": "5657528dda5254d2f99f6a22967a5b655d964cb0"
+        "sha": "fce3233446968e3debc438cb0b557fac25014178"
       },
       "homepage": "https://github.com/mohitkale/docker-kubernetes"
     },
