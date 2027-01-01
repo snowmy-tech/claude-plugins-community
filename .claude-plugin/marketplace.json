@@ -6880,7 +6880,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/activeloopai/deeplake-claude-code-plugins.git",
-        "sha": "7d17a412e983d00d86e8146a311eff017eb9f4f4"
+        "sha": "ab17c0c40e9d5e57a898ba3d9da693b07cee9bc8"
       },
       "homepage": "https://deeplake.ai/"
     },
