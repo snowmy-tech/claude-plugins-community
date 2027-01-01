@@ -7029,7 +7029,7 @@
         "url": "https://github.com/awslabs/agent-plugins.git",
         "path": "plugins/deploy-on-aws",
         "ref": "main",
-        "sha": "fe85ede4742f6037081bcbccbfa34700af1c9052"
+        "sha": "166915af63c9d3eb7e966c810845cb14e599eb3b"
       },
       "homepage": "https://github.com/awslabs/agent-plugins"
     },
