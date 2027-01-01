@@ -6922,7 +6922,7 @@
         "url": "https://github.com/DefangLabs/defang.git",
         "path": "claude-plugin",
         "ref": "main",
-        "sha": "7fd425b1fe6fcd8f7a199b9c9365c2813954b69c"
+        "sha": "735893e09a13a4450469c065a56039a334f68895"
       },
       "homepage": "https://docs.defang.io/"
     },
