@@ -7401,7 +7401,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/docusealco/docuseal-agent-skills.git",
-        "sha": "fdd746279e1bbea7c9996c6c75dd55348e28b439"
+        "sha": "d99d421eeb2e5488cdb717f1239081c7119cca93"
       },
       "homepage": "https://www.docuseal.com/"
     },
