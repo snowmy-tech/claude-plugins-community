@@ -7541,7 +7541,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/dotsecenv/dotsecenv.git",
-        "sha": "9381d5f4b7fb945ac61f9876ee8ae391a4b629a5"
+        "sha": "137e00ff3372dd8c6257deba6c8a65d29f19a2fd"
       },
       "homepage": "https://dotsecenv.com/guides/claude-code/"
     },
