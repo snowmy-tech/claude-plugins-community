@@ -8151,7 +8151,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/luminik-io/event-outbound-skill.git",
-        "sha": "c32943596d54a8f18f7d6b5314356d48baf0aa04"
+        "sha": "3838b0788c4d713efe68115f980b7081b02a495f"
       },
       "homepage": "https://www.luminik.io/tools/event-outbound/"
     },
