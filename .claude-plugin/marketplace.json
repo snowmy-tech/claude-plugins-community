@@ -8071,7 +8071,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/epicsagas/epic-harness.git",
-        "sha": "e87e51f70b04efbc8e357fe9f0da68f1d4e65d4e"
+        "sha": "dccc951e77f3bab1077da0e8e62b66edb5da2d5e"
       },
       "homepage": "https://github.com/epicsagas/plugins"
     },
