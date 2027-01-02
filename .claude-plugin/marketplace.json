@@ -8395,7 +8395,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/filestack/filestack-claude-plugin.git",
-        "sha": "0d95b05cc0549c95e98ed9d0b2d386c1945e31ac"
+        "sha": "75f44fdc160bed90354020c0d4add967f99ab428"
       },
       "homepage": "https://www.filestack.com/docs/"
     },
