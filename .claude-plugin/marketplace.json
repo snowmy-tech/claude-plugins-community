@@ -8091,7 +8091,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ezrover/ESP32-AI-Agent-Skill.git",
-        "sha": "124d298e4ccaa737dbf6d26bbae47722e17f3097"
+        "sha": "3c93b6ef03786d91d354d9533b69b7cb0213b0a3"
       },
       "homepage": "https://github.com/ezrover/ESP32-AI-Agent-Skill"
     },
