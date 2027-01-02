@@ -7815,7 +7815,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/egnyte/egnyte-for-ai.git",
-        "sha": "b2f1d26aa81a09cc729dc22040004c8064ec3495"
+        "sha": "38be79fa64e02d8724bf88befd0b3093455337f4"
       },
       "homepage": "https://developers.egnyte.com"
     },
