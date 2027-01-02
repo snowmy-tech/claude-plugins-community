@@ -7745,7 +7745,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/fastslack/mtw-e2e-runner.git",
-        "sha": "72b472f32f9121cd795b91c55dca58ccfb206b4a"
+        "sha": "2ef529d1893df0d67d84d3aa2dc8ae6000c27bf9"
       },
       "homepage": "https://www.npmjs.com/package/@matware/e2e-runner"
     },
