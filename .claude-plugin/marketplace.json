@@ -7825,7 +7825,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/phronesis-io/eigenflux-claude-plugin.git",
-        "sha": "d5ef45e25b71f320fca9c82089037102b4a93089"
+        "sha": "ca21a9057b71691e968efb8fe00481a06c67f0ac"
       },
       "homepage": "https://github.com/phronesis-io/eigenflux-claude-plugin.git"
     },
